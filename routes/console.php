@@ -14,6 +14,10 @@ use Illuminate\Support\Facades\Artisan;
 |
 */
 
+Artisan::command('vitao', function () {
+    $this->comment('Dona sonia ober ober oberdão dan dan dogolão');
+})->purpose('Display an inspiring quote');
+
 Artisan::command('inspire', function () {
     $this->comment(Inspiring::quote());
 })->purpose('Display an inspiring quote');
